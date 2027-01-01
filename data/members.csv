@@ -4,3 +4,5 @@ id,nickname,country,region,city,address_query,lat,lng,avatar,memo
 3,라면,KR,경기도,수원시 장안구,대한민국 경기도 수원시 장안구,37.3037,127.0102,./avatars/ramen.jpg,
 4,베일리,KR,대구광역시,수성구,대한민국 대구광역시 수성구,35.8581,128.6305,./avatars/bailey.jpg,
 5,해남,KR,전라남도,해남군 삼산면,대한민국 전라남도 해남군 삼산면,34.5048,126.5975,./avatars/haenam.jpg,
+6,夏季Natsuki,JP,도쿄도,신주쿠구,일본 도쿄도 신주쿠구,35.6895,139.6917,./avatars/natsuki.jpg,
+7,蒼Aoi,JP,도쿄도,신주쿠구,일본 도쿄도 신주쿠구,35.6895,139.6917,./avatars/aoi.jpg,
