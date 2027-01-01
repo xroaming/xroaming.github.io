@@ -1,0 +1,6 @@
+id,nickname,country,region,city,address_query,lat,lng,avatar,memo
+1,콕,KR,인천광역시,계양구,대한민국 인천광역시 계양구,37.5372,126.7377,./avatars/kok.jpg,
+2,브로,KR,경기도,용인시 수지구,대한민국 경기도 용인시 수지구,37.3221,127.0977,./avatars/bro.jpg,
+3,라면,KR,경기도,수원시 장안구,대한민국 경기도 수원시 장안구,37.3037,127.0102,./avatars/ramen.jpg,
+4,베일리,KR,대구광역시,수성구,대한민국 대구광역시 수성구,35.8581,128.6305,./avatars/bailey.jpg,
+5,해남,KR,전라남도,해남군 삼산면,대한민국 전라남도 해남군 삼산면,34.5048,126.5975,./avatars/haenam.jpg,
