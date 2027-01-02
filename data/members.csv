@@ -14,4 +14,5 @@ id,nickname,country,region,city,address_query,lat,lng,avatar,memo
 13,거무네,KR,전라남도,함평군,전라남도 함평군 함평읍,35.0639,126.5194,./avatars/geomune.jpg,
 14,노란나무,KR,전라남도,순천시,전라남도 순천시,34.9506,127.4875,./avatars/yellowtree.jpg,
 15,용용이,KR,강원도,동해시,강원도 동해시,37.5235,129.1136,./avatars/dragon2.jpg,
-16,믕,KR,울산광역시,남구,울산광역시 남구,35.5392,129.3124,./avatars/mung.jpg,
+16,믕mung,KR,울산광역시,남구,울산광역시 남구,35.5392,129.3124,./avatars/mung.jpg,
+17,노예주부wife,KR,부산광역시,해운대구,부산광역시 해운대구,35.1619,129.1640,./avatars/wife.jpg,
